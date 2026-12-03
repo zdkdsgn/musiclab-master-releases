@@ -23,12 +23,13 @@ Ručně: menu **MusicLab Master → Zkontrolovat aktualizace…**
 
 ## Co umí
 
-- 7 stylů masteru a automatický návrh nastavení podle rozboru mixu
-- Mixpult s otočnými knoby a parametrickým EQ, změny slyšíš okamžitě
-- Komprese po pásmech, mono basy, de-esser, šířka sterea
-- Referenční skladba, verze A/B, zpět a znovu
+- 10 stylů masteru, automatický návrh nastavení podle rozboru mixu, nebo ladění bez stylu jen podle ucha
+- Mixpult jako skutečný pult: plný EQ, kompresor, limiter, fadery, analogové VU měřáky, změny slyšíš okamžitě
+- Komprese po pásmech, mono basy, de-esser, šířka sterea, saturace a dozvuk
+- Solo/Mute pásem EQ, Mono a Dim pro kontrolu poslechu
+- Referenční skladba, paměťové scény 1–4, zpět a znovu, pokračování v rozdělané práci
 - Měření LUFS, true peak, LRA, korelace a kontrola pro streamovací služby
-- Střih a fade, mastering celého alba, export WAV a MP3 s popisky
+- Střih a fade, smyčka úseku, mastering celého alba, export WAV, MP3 i videa s masterovaným zvukem
 - Světlý i tmavý vzhled
 
 Zpracování probíhá lokálně na tvém Macu, nic se nikam nenahrává.
